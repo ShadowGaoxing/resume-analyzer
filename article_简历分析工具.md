@@ -102,6 +102,6 @@ resume-analyzer analyze resume.txt -j jd.txt
 
 ---
 
-项目地址：[GitHub - resume-analyzer](https://github.com/gaoxing/resume-analyzer)（等哥注册完后上传）
+项目地址：[GitHub - resume-analyzer](https://github.com/ShadowGaoxing/resume-analyzer)
 
 如果你觉得有用，欢迎 Star / 转发。有问题直接提 Issue。
