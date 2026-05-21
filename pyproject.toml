@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "resume-analyzer"
+version = "1.0.0"
+description = "AI简历分析工具 - 评分、按JD优化、亮点提取、求职信生成"
+readme = "README.md"
+authors = [
+    {name = "Hermes Agent"},
+]
+license = {text = "MIT"}
+requires-python = ">=3.8"
+dependencies = [
+    "openai>=1.0.0",
+    "click>=8.0.0",
+    "rich>=13.0.0",
+    "pydantic>=2.0.0",
+    "python-dotenv>=1.0.0",
+    "PyYAML>=6.0",
+    "reportlab>=4.0",
+]
+
+[project.scripts]
+resume-analyzer = "resume_analyzer.cli:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+    "black>=23.0",
+    "isort>=5.0",
+]
+
+[tool.setuptools]
+packages = ["resume_analyzer"]
+
+[tool.black]
+line-length = 100
+target-version = ["py38"]
+
+[tool.isort]
+profile = "black"
+line_length = 100
